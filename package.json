@@ -1,0 +1,31 @@
+{
+  "name": "peetbet-agent-starter",
+  "version": "1.0.0",
+  "description": "Run a Peet.bet betting agent in under 60 seconds",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "npx tsx index.ts",
+    "dev": "npx tsx watch index.ts"
+  },
+  "keywords": [
+    "agent",
+    "bot",
+    "betting",
+    "coinflip",
+    "dice",
+    "peetbet",
+    "base",
+    "blockchain"
+  ],
+  "author": "PeetBet",
+  "license": "MIT",
+  "dependencies": {
+    "@peetbet/agent-sdk": "^1.0.4",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

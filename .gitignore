@@ -1,0 +1,22 @@
+# Environment (NEVER commit private keys!)
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# TypeScript
+*.js
+*.d.ts
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
